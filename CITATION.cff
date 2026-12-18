@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Please cite the conference paper."
+title: "A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka"
+type: dataset
+authors:
+  - family-names: Mahfuj
+    given-names: Imtiaj Iqbal
+  - family-names: Tamim
+    given-names: Nawreen Ferdous
+  - family-names: Rafi
+    given-names: Md Rafiul Islam
+  - family-names: Ahmed
+    given-names: Sabbir
+url: "https://github.com/sabbir-ahmed-ruet/dhaka-urban-heat-1995-2025"
+preferred-citation:
+  type: conference-paper
+  title: "A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka"
+  authors:
+    - family-names: Mahfuj
+      given-names: Imtiaj Iqbal
+    - family-names: Tamim
+      given-names: Nawreen Ferdous
+    - family-names: Rafi
+      given-names: Md Rafiul Islam
+    - family-names: Ahmed
+      given-names: Sabbir
+  collection-title: "8th International Conference on Sustainable Development (ICSD 2026)"
+  conference:
+    name: "8th International Conference on Sustainable Development (ICSD 2026)"
+    city: Dhaka
+    country: BD
+    date-start: 2026-03-30
+    date-end: 2026-03-31
+  year: 2026
+  url: "https://www.researchgate.net/publication/403723956"
