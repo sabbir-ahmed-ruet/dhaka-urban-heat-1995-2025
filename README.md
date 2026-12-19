@@ -2,7 +2,7 @@
 
 **A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka**
 
-I. I. Mahfuj, N. F. Tamim, M. R. I. Rafi and **S. Ahmed** · 8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 30–31 March 2026
+I. I. Mahfuj, N. F. Tamim, M. R. I. Rafi and **S. Ahmed** · 8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 11–12 April 2026
 
 [Read the paper](https://www.researchgate.net/publication/403723956) · [See it on the 3D map](https://sabbir-ahmed-ruet.github.io/#dhaka)
 
@@ -73,6 +73,6 @@ GitHub can also export this as APA or BibTeX: use **Cite this repository** in th
 
 ## Files and reuse
 
-This page summarises a published paper. The original GIS files and processing scripts are held by a co-author and are not stored here. For access, contact the corresponding author, Imtiaj Iqbal Mahfuj, through the paper's ResearchGate page.
+This page summarises a conference paper. The original GIS files and processing scripts are held by a co-author and are not stored here. For access, contact the corresponding author, Imtiaj Iqbal Mahfuj, through the paper's ResearchGate page.
 
 Text, tables and figures are © the authors. Please cite the paper if you use them. Basemaps shown in the figures belong to their providers.
